@@ -1,25 +1,25 @@
 {
  "schema": 2,
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-07",
  "synced": {
-  "lists": "2026-11-30",
-  "cache": "2026-11-30",
-  "rulings": "2026-11-30",
-  "precons": "2026-11-30"
+  "lists": "2026-12-07",
+  "cache": "2026-12-07",
+  "rulings": "2026-12-07",
+  "precons": "2026-12-07"
  },
  "counts": {
   "cache": 35386,
   "lists": 84,
-  "rulings": 80077,
+  "rulings": 80090,
   "precons": 0
  },
  "files": {
   "data/commander-banlist.json": {
-   "sha": "0463f0dc5782841a23afa5807d1cdb3e6e27ffeb",
+   "sha": "dd6401f8d122579797d3bba903c4aa5389153a4f",
    "bytes": 1866
   },
   "data/game-changers.json": {
-   "sha": "bf4d5208f6512bb14ddc40de664d2f05e53bdfd4",
+   "sha": "dc760d8cd8f108554d2a52270d696a3328b21618",
    "bytes": 1274
   },
   "precons/20-ways-to-win-sld.txt": {
@@ -853,12 +853,12 @@
  },
  "assets": {
   "card-cache.json.gz": {
-   "sha256": "e86f302e52c721bdf5625d77d589cac88cb0adabc2eeefe670a4f20ecbd653c0",
-   "bytes": 7990990
+   "sha256": "4919cbaced4ad2a5d3812cff02d6c193a7e7461bdf76f607d5ab3f2aee3cee23",
+   "bytes": 7991451
   },
   "rulings.json.gz": {
-   "sha256": "cd71079e4e16f822bb6573c129c3f2912a7e1beeffe01c8691f2701e8a3af2c4",
-   "bytes": 5023589
+   "sha256": "b65094984b8b2117b19c506716b5d8fd690e0047b2092d6803c6ec66a112379d",
+   "bytes": 5024053
   }
  }
 }

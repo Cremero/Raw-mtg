@@ -1,7 +1,7 @@
 {
  "format": "Commander",
- "source": "Scryfall legalities.commander (Action)",
- "last_verified": "2026-12-14",
+ "source": "Scryfall banned:commander (n8n)",
+ "last_verified": "2026-12-21",
  "banned_cards": [
   "Adriana's Valor",
   "Advantageous Proclamation",
@@ -31,7 +31,6 @@
   "Fastbond",
   "Flash",
   "Golos, Tireless Pilgrim",
-  "Griselbrand",
   "Hired Heist",
   "Hold the Perimeter",
   "Hullbreacher",
@@ -74,7 +73,6 @@
   "Stone-Throwing Devils",
   "Summoner's Bond",
   "Sundering Titan",
-  "Sylvan Primordial",
   "Tempest Efreet",
   "Time Vault",
   "Time Walk",
